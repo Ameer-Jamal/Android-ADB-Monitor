@@ -98,7 +98,7 @@ public final class Main extends Activity {
         scroll.addView(column, -1, -2);
         setContentView(scroll);
         LinearLayout top = box(0);
-        left(top, text("Debug Monitor", 26, WHITE, true));
+        left(top, text("ADB Monitor", 26, WHITE, true));
         top.addView(button("Refresh", m::connect));
         column.addView(top, -1, -2);
         gap(column, 10);

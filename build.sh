@@ -19,7 +19,7 @@ mkdir -p "$out/classes" "$out/dex" "$out/gen"
 src=app/src/main
 sed 's/<manifest /<manifest package="dev.ameer.debugmonitor" /' "$src/AndroidManifest.xml" >"$out/AndroidManifest.xml"
 aapt2 compile --dir "$src/res" -o "$out/res.zip"
-aapt2 link -I "$ANDROID_JAR" --min-sdk-version 30 --target-sdk-version 35 --version-code 1 --version-name 1.0 --java "$out/gen" --manifest "$out/AndroidManifest.xml" -A "$src/assets" -o "$out/base.apk" "$out/res.zip"
+aapt2 link -I "$ANDROID_JAR" --min-sdk-version 30 --target-sdk-version 35 --version-code 2 --version-name 1.0.1 --java "$out/gen" --manifest "$out/AndroidManifest.xml" -A "$src/assets" -o "$out/base.apk" "$out/res.zip"
 javac --release 8 -cp "$ANDROID_JAR:build/deps/*" -d "$out/classes" "$out/gen"/dev/ameer/debugmonitor/R.java "$src"/java/dev/ameer/debugmonitor/*.java
 java -cp "$D8_JAR" com.android.tools.r8.D8 --min-api 30 --lib "$ANDROID_JAR" --output "$out/dex" "$out"/classes/dev/ameer/debugmonitor/*.class build/deps/*.jar
 zip -q -j "$out/base.apk" "$out/dex/classes.dex"

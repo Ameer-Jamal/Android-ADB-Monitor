@@ -1,16 +1,22 @@
-# Debug Monitor
+# Android ADB Monitor
 
-A small Android dashboard for checking USB and wireless debugging with [Shizuku](https://shizuku.rikka.app/). Android 11 or later. No Internet permission, analytics, accounts or connection history.
+See which devices are connected to your Android phone over wireless ADB, check USB debugging and get alerts when a new connection appears. Runs on Android 11+ with [Shizuku](https://shizuku.rikka.app/).
 
-[Download the signed APK](https://github.com/Ameer-Jamal/DebugMonitor/releases/latest/download/DebugMonitor.apk)
+- **USB debugging** — check the switch and USB data link separately.
+- **Wireless debugging** — see paired devices, active Wi-Fi clients, IP addresses and the ADB port.
+- **Connection alerts** — start or stop local monitoring and check a timestamped home screen widget.
+
+No Internet permission, analytics, accounts or stored connection history.
+
+[Download the signed APK](https://github.com/Ameer-Jamal/Android-ADB-Monitor/releases/latest/download/DebugMonitor.apk)
 
 ## Use
 
-1. Start Shizuku, open Debug Monitor and grant access.
+1. Start Shizuku, open ADB Monitor and grant access.
 2. Check the **On** or **Off** buttons for each debugging mode. Tap a button to change that setting after confirmation. Disabling debugging can disconnect your current session. Some phones require additional approval in Developer options.
 3. Check **Connected now** for active paired Wi-Fi clients and established TCP connections to the reported ADB ports. **Paired devices** also includes remembered devices that are offline.
 4. Choose **Start connection alerts** to watch in the background. Allow notifications. Use **Stop** in the ongoing notification to end the session.
-5. Add the **Debug Monitor** widget from your launcher's widget picker. Tap it to refresh in the app.
+5. Add the **ADB Monitor** widget from your launcher's widget picker. Tap it to refresh in the app.
 
 ## What the readings mean
 

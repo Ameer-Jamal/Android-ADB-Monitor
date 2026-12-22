@@ -4,7 +4,7 @@
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE"/>
     <queries><package android:name="moe.shizuku.privileged.api"/></queries>
-    <application android:allowBackup="false" android:label="Debug Monitor" android:icon="@drawable/icon"
+    <application android:allowBackup="false" android:label="ADB Monitor" android:icon="@drawable/icon"
         android:theme="@android:style/Theme.Material.NoActionBar" android:name=".Monitor">
         <meta-data android:name="moe.shizuku.client.V3_SUPPORT" android:value="true"/>
         <provider android:name="rikka.shizuku.ShizukuProvider" android:authorities="dev.ameer.debugmonitor.shizuku"
